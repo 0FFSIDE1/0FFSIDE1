@@ -1,108 +1,123 @@
-# Hi there, I'm SOMTOCHUKWU EMMANUEL
+<!--
+  Profile README — quiet confidence, strong signal.
+  Custom artwork lives in /assets/profile-hero.svg.
+-->
 
-Welcome to my GitHub profile! I’m a passionate software developer with extensive experience in various programming languages, frameworks, and development tools. 🚀
+<div align="center">
+  <img src="assets/profile-hero.svg" alt="Somtochukwu Emmanuel — DevOps Engineer" width="100%" />
+  <br />
+  <a href="https://github.com/0FFSIDE1">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/somtochukwu-aguinam-ojukwu-a41852111/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:emmanuelsomtocontact@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/OFFSID5">X</a>
+</div>
+
+<br />
+
+## The work, behind the work.
+
+I’m a DevOps Engineer focused on building and operating dependable infrastructure — from cloud foundations and delivery pipelines to observability, security, and production troubleshooting.
+
+I care about the details that make systems work in the real world: repeatable deployments, useful signals, safe recovery paths, and automation that reduces operational friction.
+
+**Currently:** DevOps Engineer at Green Tech Communications and Network  
+**Based in:** Lagos, Nigeria
 
 ---
 
-## 💻 My Tech Stack
+## Operating principles
 
-Here’s a snapshot of the languages, frameworks, and tools I’ve mastered:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / Infrastructure</strong><br />
+      AWS · Terraform · Linux · Ansible<br />
+      Cloud foundations, server operations, configuration management, and recovery readiness.
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Delivery</strong><br />
+      GitHub Actions · Docker · Kubernetes<br />
+      Build, release, deployment verification, health checks, and rollback workflows.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 / Observability</strong><br />
+      Prometheus · Grafana · Loki · Alloy<br />
+      Metrics, logs, telemetry, dashboards, and evidence-led troubleshooting.
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 / Reliability</strong><br />
+      Python · Bash · PostgreSQL · Redis<br />
+      Automation, diagnostics, performance investigation, and resilient service workflows.
+    </td>
+  </tr>
+</table>
 
-### **Languages**
+## Selected engineering work
+
+| Area | What I work on |
+|:--|:--|
+| **Cloud recovery** | AWS infrastructure and Terraform workflows for machine images, server backups, and recovery readiness. |
+| **Observability** | Metrics and dashboards with Prometheus and Grafana; log aggregation and telemetry with Loki and Grafana Alloy. |
+| **Release engineering** | Automated frontend and container delivery, versioned artifacts, deployment validation, and rollback procedures. |
+| **Container platforms** | Docker-based application delivery, image builds, environment configuration, and Kubernetes-related workloads. |
+| **Performance & reliability** | Investigation of database latency, connection-pool contention, asynchronous processing, and event-processing safeguards. |
+| **Web & identity operations** | Nginx, DNS, TLS, Docker networking, Keycloak, OIDC, and MFA troubleshooting. |
+
+## Tools I reach for
+
 <div align="center">
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" title="Python"/>
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript">
+
+**CLOUD & IaC**
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,pulumi" alt="AWS, Terraform, Ansible, Pulumi" />
+
+**PLATFORMS & DELIVERY**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,githubactions,nginx" alt="Linux, Docker, Kubernetes, GitHub Actions, Nginx" />
+
+**OBSERVABILITY & DATA**
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,redis,mysql" alt="Prometheus, Grafana, PostgreSQL, Redis, MySQL" />
+
+**ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=python,bash,django,fastapi,git" alt="Python, Bash, Django, FastAPI, Git" />
 
 </div>
 
-### **Frameworks & Libraries**
-<div align="center">
-  <img src="https://img.shields.io/badge/-Django-092D40?style=flat&logo=django&logoColor=white" alt="Django" title="Django"/>
-  <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" title="FastAPI"/>
-    <img src="https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" title="Flask"/>
-   <img src="https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js" title="Node.js"/>
-  <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white" alt="Vue.js" title="Vue.js"/>
-  <img src="https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" alt="TailwindCSS" title="TailwindCSS"/>
-  <img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" title="Bootstrap"/>
-  <img src="https://img.shields.io/badge/-Django%20REST%20Framework-0085B6?style=flat&logo=django&logoColor=white" alt="Django REST Framework" title="Django REST Framework"/>
-  <img src="https://img.shields.io/badge/-Django%20Ninja-092E20?style=flat&logo=django&logoColor=white" alt="Django Ninja" title="Django Ninja"/>
-</div>
-
-### **Databases**
-<div align="center">
-  <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" title="MySQL"/>
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" title="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" title="MongoDB"/>
-  <img src="https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" title="Redis"/>
-  <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" title="SQLite"/>
-</div>
-
-### **Cloud & DevOps**
-<div align="center">
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" title="Docker"/>
-  <img src="https://img.shields.io/badge/-Nginx-009639?style=flat&logo=nginx&logoColor=white" alt="Nginx" title="Nginx"/
- 
-  <img src="https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white" alt="Google Cloud" title="Google Cloud"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white" alt="AWS" title="AWS"/>
-  Google Cloud
-
-</div>
-
-### **Version Control & CI/CD**
-<div align="center">
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" title="Git"/>
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" title="GitHub"/>
-  <img src="https://img.shields.io/badge/-GitLab-FCA121?style=flat&logo=gitlab&logoColor=white" alt="GitLab" title="GitLab"/>
-  
-</div>
-
-### **Testing**
-<div align="center">
-  <img src="https://img.shields.io/badge/-PyTest-000000?style=flat&logo=pytest&logoColor=white" alt="PyTest" title="PyTest"/>
-  <img src="https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman" title="Postman"/> 
-  TDD
-</div>
-
-### **Security**
-<div align="center">
-  <img src="https://img.shields.io/badge/-Django_Security_Middleware-092E20?style=flat&logo=django&logoColor=white" alt="Django Security Middleware" title="Django Security Middleware"/>
-  <img src="https://img.shields.io/badge/-JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" title="JWT"/>
-  <img src="https://img.shields.io/badge/-OAuth2-338EFF?style=flat&logo=oauth&logoColor=white" alt="OAuth2" title="OAuth2"/>
-  <img src="https://img.shields.io/badge/-SSL/TLS-721412?style=flat&logo=openssl&logoColor=white" alt="SSL/TLS" title="SSL/TLS"/>
-</div>
-
-
-### **Task Tools**
-<div align="center">
-  <img src="https://img.shields.io/badge/-Celery-37814A?style=flat&logo=celery&logoColor=white" alt="Celery" title="Celery"/>
-  <img src="https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" title="Redis"/>
-  <img src="https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white" alt="RabbitMQ" title="RabbitMQ"/>
-  <img src="https://img.shields.io/badge/-Flower-00C7B7?style=flat&logo=flower" alt="Flower" title="Flower"/>
-</div>
+<sub>Also working with: Loki, Grafana Alloy, RabbitMQ, Celery, GitLab CI, Docker Compose, pgvector, pytest, and OpenID Connect.</sub>
 
 ---
 
-## 🚀 What I'm Working On
+## Beyond infrastructure
 
-- 📚 Learning **Machine Learning** and **AI**.
-- 💻 Building an **eCommerce Platform** with **Vue** and **Python**.
-- 🎯 Improving my skills in **AWS**, **Kubernetes**, **Docker**.
+My software-engineering background includes backend systems built with **Python, Django, FastAPI, PostgreSQL, and Redis**. That perspective helps me think beyond deployment: application behavior, data, asynchronous workloads, and the operational realities of running services.
 
----
+I’m interested in thoughtful engineering, platform reliability, cloud automation, and systems that remain understandable as they grow.
 
 ---
 
-## 📞 Contact Me
+<div align="center">
 
-Feel free to reach out if you want to collaborate or just chat about tech! 
+### Have a system to make more reliable?
 
-- 📧 Email: [offsideint@gmail.com](mailto:ioffsideint@gmail.com)
+Open to thoughtful collaborations and conversations around DevOps, cloud infrastructure, platform engineering, and backend systems.
 
----
+<a href="mailto:emmanuelsomtocontact@gmail.com">
+  <img src="https://img.shields.io/badge/LET'S_TALK-b7f36b?style=for-the-badge&logoColor=101613" alt="Let's talk" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/somtochukwu-aguinam-ojukwu-a41852111/">
+  <img src="https://img.shields.io/badge/CONNECT-1b2821?style=for-the-badge&logo=linkedin&logoColor=b7f36b" alt="Connect on LinkedIn" />
+</a>
 
-## 📱 Connect with me on:
+<br /><br />
 
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/OFFSID5)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/somtochukwu-aguinam-ojukwu-a41852111)
-[![Resume](https://img.shields.io/badge/-Hire_Me-ff69b4?style=for-the-badge&logo=sparkles&logoColor=white)](https://drive.google.com/file/d/1FOZj0WHEeFLu_mn4l-eIEGs16QXB17PL/view?usp=sharing)
+<sub>Build deliberately. Automate thoughtfully. Keep systems observable.</sub>
 
+</div>
