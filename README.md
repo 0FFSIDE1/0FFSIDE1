@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="Somtochukwu Emmanuel — DevOps Engineer" width="100%" />
+  <img src="assets/profile-hero.svg" alt="Somtochukwu Emmanuel — Software Engineer" width="100%" />
   <br />
   <a href="https://github.com/0FFSIDE1">GitHub</a>
   &nbsp;·&nbsp;
@@ -19,7 +19,7 @@
 
 ## The work, behind the work.
 
-I’m a DevOps Engineer focused on building and operating dependable infrastructure — from cloud foundations and delivery pipelines to observability, security, and production troubleshooting.
+I’m a Software Engineer focused on building and operating dependable infrastructure — from cloud foundations and delivery pipelines to observability, security, and production troubleshooting.
 
 I care about the details that make systems work in the real world: repeatable deployments, useful signals, safe recovery paths, and automation that reduces operational friction.
 
